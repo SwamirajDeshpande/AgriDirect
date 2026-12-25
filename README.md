@@ -53,6 +53,7 @@ loading, then press **F5** (uses the *Run Marketplace* configuration).
 
 ### System Architecture
 
+<img src="ER Diagram AgriDirect.png" alt="System Architecture" width="800" style="border-radius: 8px; border: 1px solid #ddd; margin: 20px 0;"/>
 ---
 
 ### Demo accounts
