@@ -1,4 +1,4 @@
-# Digital Farmer-to-Buyer Marketplace
+# 🌾 Digital Farmer-to-Buyer Marketplace
 
 *Connecting fresh supply with trusted demand.*
 
