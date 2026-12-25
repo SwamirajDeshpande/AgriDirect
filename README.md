@@ -1,4 +1,4 @@
-# 🌾 Digital Farmer-to-Buyer Marketplace
+# 🌾 AgriDirect - *Digital Farmer-to-Buyer Marketplace*
 
 *Connecting fresh supply with trusted demand.*
 
