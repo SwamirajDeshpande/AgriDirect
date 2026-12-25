@@ -49,6 +49,12 @@ loading, then press **F5** (uses the *Run Marketplace* configuration).
 > Always run the app from the **project root folder**, because that is where
 > it looks for `db.properties`.
 
+---
+
+### System Architecture
+
+---
+
 ### Demo accounts
 
 All demo accounts use the password **`password123`**.
